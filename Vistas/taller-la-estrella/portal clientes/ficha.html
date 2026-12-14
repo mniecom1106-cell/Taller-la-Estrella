@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha técnica | Taller La Estrella</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="estilos.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+  <nav class="navbar navbar-expand-md navbar-dark cabecera">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="index.html"><img src="logo.png" width="65"
+          alt="Logo" class="rounded bg-white">Taller La Estrella</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu"
+        aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-md-4">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Mi garaje</a></li>
+          <li class="nav-item"><a class="nav-link" href="chat.html">Chat</a></li>
+          <li class="nav-item"><a class="nav-link" href="citas.html">Citas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="container py-4">
+    <a href="index.html" class="text-decoration-none">← Volver a mi garaje</a>
+    <h1 class="h2 fw-bold mt-3">Volkswagen Golf</h1>
+    <p class="text-secondary">1234 LKM · 2021 · Diésel</p>
+    <div class="row g-4 mt-2">
+      <aside class="col-12 col-md-3">
+        <div class="nav nav-pills flex-column gap-2" role="tablist" aria-label="Información del vehículo">
+          <button class="nav-link active text-start" data-bs-toggle="pill" data-bs-target="#ficha" type="button"
+            role="tab">Ficha técnica</button>
+          <button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#mantenimiento" type="button"
+            role="tab">Mantenimiento</button>
+          <button class="nav-link text-start" data-bs-toggle="pill" data-bs-target="#reparacion" type="button"
+            role="tab">Sugerencias de reparación</button>
+        </div>
+      </aside>
+      <section class="col-12 col-md-9 tab-content">
+        <div class="tab-pane fade show active" id="ficha" role="tabpanel">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h4">Ficha técnica del vehículo</h2>
+              <div class="bg-light rounded text-center my-4"><img src="coche1.svg" alt="Ilustración del vehículo"
+                  class="img-fluid" style="max-height:160px"></div>
+              <div class="row row-cols-1 row-cols-sm-2 g-4">
+                <div class="col"><small class="text-secondary d-block">Marca</small><strong>Volkswagen</strong></div>
+                <div class="col"><small class="text-secondary d-block">Modelo</small><strong>Golf VIII</strong></div>
+                <div class="col"><small class="text-secondary d-block">Matrícula</small><strong>1234 LKM</strong></div>
+                <div class="col"><small class="text-secondary d-block">Año de matriculación</small><strong>2021</strong>
+                </div>
+                <div class="col"><small class="text-secondary d-block">Motorización</small><strong>2.0 TDI</strong>
+                </div>
+                <div class="col"><small class="text-secondary d-block">Potencia</small><strong>150 CV</strong></div>
+                <div class="col"><small class="text-secondary d-block">Combustible</small><strong>Diésel</strong></div>
+                <div class="col"><small class="text-secondary d-block">Kilometraje</small><strong>85.000 km</strong>
+                </div>
+                <div class="col"><small class="text-secondary d-block">Transmisión</small><strong>Manual</strong></div>
+                <div class="col"><small class="text-secondary d-block">Próxima ITV</small><strong>Junio de 2027</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="mantenimiento" role="tabpanel">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h4">Historial de mantenimiento</h2>
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th>Intervención</th>
+                      <th>Fecha</th>
+                      <th>Kilometraje</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Cambio de aceite y filtros</td>
+                      <td>15/10/2026</td>
+                      <td>80.000 km</td>
+                    </tr>
+                    <tr>
+                      <td>Pastillas de freno</td>
+                      <td>20/06/2026</td>
+                      <td>72.000 km</td>
+                    </tr>
+                    <tr>
+                      <td>Revisión general</td>
+                      <td>10/02/2026</td>
+                      <td>65.000 km</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="reparacion" role="tabpanel">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h4">Sugerencias de reparación</h2>
+              <div class="list-group list-group-flush">
+                <div class="list-group-item px-0"><strong>Revisión de neumáticos</strong>
+                  <p class="text-secondary mb-0">Comprobar desgaste y presión.</p>
+                </div>
+                <div class="list-group-item px-0"><strong>Revisión de climatización</strong>
+                  <p class="text-secondary mb-0">Comprobar rendimiento del circuito.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+body {
+    color: #142b46;
+}
+
+.cabecera {
+    background-color: #142b46;
+}
+
+.navbar .nav-link.active {
+    color: #efbd54;
+}
+
+.foto {
+    height: 145px;
+    object-fit: contain;
+    background: #e9eef4;
+}
+
+.agregar {
+    min-height: 280px;
+    border: 2px dashed #aab8c8;
+    color: #142b46;
+    background: #fff;
+}
+
+.agregar:hover {
+    border-color: #d4a43d;
+    background: #fffcf3;
+}
+
+.nav-pills .nav-link {
+    color: #142b46;
+}
+
+.nav-pills .nav-link.active {
+    background: #142b46;
+    color: white;
+}
